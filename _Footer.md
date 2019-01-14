@@ -1,1 +1,1 @@
-Doris Michel - M2 DSN / Pour le cours d'image numérique
+Doris Michel - M2 CVG DSN / Pour le cours d'image numérique
